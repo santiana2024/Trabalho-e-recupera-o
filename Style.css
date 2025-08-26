@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+ 
+body{
+ background: 305050;
+  color: white;
+   text-aling: center;
+   padding: 0 24px;
+   font-size: 20px;
+   font-family: "Roboto", sans-serif;
+
+}
+
+.texto-um{
+    color:#FFA500;
+    font-size: 24px;
+
+}
+
+.texto-dois{
+    color: FFA500;
+    font-size: 24px;
+
+}
+
+.paragrafo{
+    font-size: 20px;
+}
+
+.rodape{
+   text-aling: center;
+    display:grid;
+    font-size: 20px;
+
+}
+
+.imagem{
+  width:60%
+}
+
+.linha{
+ border-bottom: 1px solid #808080;
+ border-top: 1px solid #808080;
+
+}
